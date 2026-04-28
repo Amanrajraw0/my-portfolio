@@ -56,7 +56,7 @@ export default function Navbar() {
 
         {/* Resume Button (Desktop) & Hamburger (Mobile) */}
         <div className="flex items-center gap-4">
-          <button className="hidden md:block text-primary dark:text-primary font-space-grotesk tracking-tight font-medium hover:scale-105 hover:bg-white/5 transition-all duration-300 active:scale-95 px-4 py-2 border border-primary/30 rounded-full bg-primary/10">Resume</button>
+          <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="hidden md:block text-primary dark:text-primary font-space-grotesk tracking-tight font-medium hover:scale-105 hover:bg-white/5 transition-all duration-300 active:scale-95 px-4 py-2 border border-primary/30 rounded-full bg-primary/10">Resume</a>
           
           <button 
             className="md:hidden flex items-center justify-center w-10 h-10 rounded-full bg-white/5 border border-white/10 text-white"
@@ -76,7 +76,7 @@ export default function Navbar() {
           <a className="mobile-link text-3xl font-space-grotesk font-bold text-on-surface hover:text-primary transition-colors" href="#projects" onClick={closeMenu}>Projects</a>
           <a className="mobile-link text-3xl font-space-grotesk font-bold text-on-surface hover:text-primary transition-colors" href="#experience" onClick={closeMenu}>Experience</a>
           <a className="mobile-link text-3xl font-space-grotesk font-bold text-on-surface hover:text-primary transition-colors" href="#contact" onClick={closeMenu}>Contact</a>
-          <button className="mobile-link mt-8 text-primary font-space-grotesk font-bold text-xl px-8 py-3 border border-primary/30 rounded-full bg-primary/10">Download Resume</button>
+          <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="mobile-link mt-8 text-primary font-space-grotesk font-bold text-xl px-8 py-3 border border-primary/30 rounded-full bg-primary/10 inline-block text-center" onClick={closeMenu}>Download Resume</a>
         </nav>
       </div>
     </>

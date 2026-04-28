@@ -72,7 +72,7 @@ export default function Home() {
           <div className="hero-image flex-1 flex justify-center md:justify-end z-10 relative mt-8 md:mt-0">
             <div className="w-64 h-64 sm:w-72 sm:h-72 md:w-96 md:h-96 rounded-full overflow-hidden border-2 border-primary-container/30 shadow-[0_20px_40px_rgba(0,0,0,0.4)] relative">
               <div className="absolute inset-0 bg-gradient-to-tr from-primary-container/20 to-transparent mix-blend-overlay z-10 pointer-events-none"></div>
-              <img alt="Profile Illustration" className="w-full h-full object-cover filter contrast-125 saturate-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmnQaAeGj-t09fpT568LM22WQy4cfENCVvqkqYhiiQei3xJ67SNA3P4lPHeio8ikNkg6hRRx3MKcCMhics8P7MeK4CHqkThEZ662-zcC0mK6gOuZn3ldjj7DpUGGgYs5-dAhqDM1z6xuUQ09fkJMGwzaSGjWO8ulVxYVWTKoc2AMRGClRfHlN2VnToKW9FJL2NuDunAZBz0triafBuKplrIAyXe44xHHpsPEaK5m5-Y0oCMLRYwnhi8LJk_k_jg8JI53lPxwpiKzO9"/>
+              <img alt="Profile Illustration" className="w-full h-full object-cover filter contrast-125 saturate-50" src="/profile.jpeg"/>
             </div>
           </div>
         </section>
@@ -136,6 +136,12 @@ export default function Home() {
               <div>
                 <h3 className="font-space-grotesk text-xl md:text-2xl font-semibold leading-[1.3] text-on-surface mb-3">Tools & Automation</h3>
                 <div className="flex flex-wrap gap-2">
+                  <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-on-surface-variant font-inter text-xs font-semibold leading-none tracking-[0.1em]">Docker</span>
+                  <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-on-surface-variant font-inter text-xs font-semibold leading-none tracking-[0.1em]">Kubernetes</span>
+                  <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-on-surface-variant font-inter text-xs font-semibold leading-none tracking-[0.1em]">Ansible</span>
+                  <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-on-surface-variant font-inter text-xs font-semibold leading-none tracking-[0.1em]">Jenkins</span>
+                  <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-on-surface-variant font-inter text-xs font-semibold leading-none tracking-[0.1em]">MS Excel</span>
+                  <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-on-surface-variant font-inter text-xs font-semibold leading-none tracking-[0.1em]">MS Word</span>
                   <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-on-surface-variant font-inter text-xs font-semibold leading-none tracking-[0.1em]">Git</span>
                   <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-on-surface-variant font-inter text-xs font-semibold leading-none tracking-[0.1em]">GitHub</span>
                   <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-on-surface-variant font-inter text-xs font-semibold leading-none tracking-[0.1em]">CI/CD</span>
@@ -234,30 +240,50 @@ export default function Home() {
             <div className="relative pl-6 md:pl-8 border-l border-white/10 space-y-8">
               <div className="relative">
                 <div className="absolute -left-[30px] md:-left-[37px] top-1 w-4 h-4 rounded-full bg-primary-container border-4 border-background"></div>
-                <h3 className="font-space-grotesk text-xl md:text-2xl font-semibold leading-[1.3] text-on-surface mb-1">Internship - DevOps &amp; Development</h3>
-                <p className="font-inter text-xs font-semibold leading-none tracking-[0.1em] text-primary mb-3">Tech Corp | 2023</p>
-                <p className="font-inter text-sm md:text-base leading-[1.6] text-on-surface-variant">Focused on establishing and optimizing CI/CD pipelines to streamline development workflows. Contributed to automation scripts that reduced deployment time by 30%.</p>
+                <h3 className="font-space-grotesk text-xl md:text-2xl font-semibold leading-[1.3] text-on-surface mb-1">Cloud Technology Intern</h3>
+                <p className="font-inter text-xs font-semibold leading-none tracking-[0.1em] text-primary mb-3">NullClass | Sep 2025 - Nov 2025</p>
+                <p className="font-inter text-sm md:text-base leading-[1.6] text-on-surface-variant">Completed a structured Cloud Technology internship, designing and implementing a CI/CD pipeline automating build, test, and deployment on AWS. Utilized Docker for containerization and Kubernetes for orchestration. Implemented Infrastructure as Code (IaC) with Terraform and Ansible, along with monitoring via Prometheus and Grafana.</p>
               </div>
             </div>
           </div>
-          {/* Achievements */}
+          {/* Certifications */}
           <div>
             <h2 className="font-space-grotesk text-3xl md:text-4xl lg:text-[48px] font-bold leading-[1.2] tracking-[-0.01em] text-on-surface mb-8 flex items-center gap-4 mt-8 lg:mt-0">
-              <span className="text-primary-container">05.</span> Achievements
+              <span className="text-primary-container">05.</span> Certifications
             </h2>
             <div className="bg-surface-container/20 backdrop-blur-md border border-white/5 rounded-xl p-6 shadow-[0_10px_30px_rgba(0,0,0,0.2)]">
-              <ul className="space-y-4">
+              <ul className="space-y-6">
                 <li className="flex items-start gap-3">
-                  <span className="material-symbols-outlined text-tertiary mt-1 shrink-0">emoji_events</span>
-                  <span className="font-inter text-sm md:text-base leading-[1.6] text-on-surface-variant">Deep knowledge and practical application of <strong className="text-on-surface">AI Agents</strong> in solving complex workflow problems.</span>
+                  <span className="material-symbols-outlined text-tertiary mt-1 shrink-0">verified</span>
+                  <div>
+                    <h4 className="font-space-grotesk font-semibold text-on-surface">Data Science & Generative AI</h4>
+                    <p className="font-inter text-xs text-primary mb-1">NullClass | Sep 2025</p>
+                    <p className="font-inter text-sm md:text-base leading-[1.6] text-on-surface-variant">Completed training in Data Science and built a real-time Text-to-Image Generator using Generative AI.</p>
+                  </div>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="material-symbols-outlined text-tertiary mt-1 shrink-0">emoji_events</span>
-                  <span className="font-inter text-sm md:text-base leading-[1.6] text-on-surface-variant">Proficient in utilizing modern <strong className="text-on-surface">automation tools</strong> to enhance productivity.</span>
+                  <span className="material-symbols-outlined text-tertiary mt-1 shrink-0">verified</span>
+                  <div>
+                    <h4 className="font-space-grotesk font-semibold text-on-surface">Cloud Technology Internship Certificate</h4>
+                    <p className="font-inter text-xs text-primary mb-1">NullClass | Nov 2025</p>
+                    <p className="font-inter text-sm md:text-base leading-[1.6] text-on-surface-variant">Awarded on successful completion of Cloud Technology internship, recognizing technical skills and team contribution.</p>
+                  </div>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="material-symbols-outlined text-tertiary mt-1 shrink-0">emoji_events</span>
-                  <span className="font-inter text-sm md:text-base leading-[1.6] text-on-surface-variant">Active involvement in <strong className="text-on-surface">building startups</strong> and understanding the technical requirements of early-stage products.</span>
+                  <span className="material-symbols-outlined text-tertiary mt-1 shrink-0">verified</span>
+                  <div>
+                    <h4 className="font-space-grotesk font-semibold text-on-surface">Power BI Workshop</h4>
+                    <p className="font-inter text-xs text-primary mb-1">OfficeMaster | Aug 2025</p>
+                    <p className="font-inter text-sm md:text-base leading-[1.6] text-on-surface-variant">Built professional dashboards with real-world datasets; applied data modelling, DAX functions, and visualization.</p>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="material-symbols-outlined text-tertiary mt-1 shrink-0">verified</span>
+                  <div>
+                    <h4 className="font-space-grotesk font-semibold text-on-surface">Fundamentals of Docker & Kubernetes</h4>
+                    <p className="font-inter text-xs text-primary mb-1">Scaler | Nov 2025</p>
+                    <p className="font-inter text-sm md:text-base leading-[1.6] text-on-surface-variant">Attended a focused masterclass on containerization, orchestration, and DevOps workflows for scalable deployment.</p>
+                  </div>
                 </li>
               </ul>
             </div>
@@ -278,10 +304,10 @@ export default function Home() {
           <div className="text-lg font-bold text-white font-space-grotesk tracking-tight">CS Portfolio</div>
           <div className="text-slate-500 font-space-grotesk text-sm">© 2024 CS Portfolio. Built with precision.</div>
           <div className="flex flex-wrap justify-center items-center gap-4 md:gap-6">
-            <a className="text-slate-500 hover:text-cyan-400 transition-colors font-space-grotesk text-sm cursor-pointer">GitHub</a>
-            <a className="text-slate-500 hover:text-cyan-400 transition-colors font-space-grotesk text-sm cursor-pointer">LinkedIn</a>
-            <a className="text-slate-500 hover:text-cyan-400 transition-colors font-space-grotesk text-sm cursor-pointer">Twitter</a>
-            <a className="text-slate-500 hover:text-cyan-400 transition-colors font-space-grotesk text-sm cursor-pointer">Email</a>
+            <a href="https://github.com/Amanrajraw0" target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:text-cyan-400 transition-colors font-space-grotesk text-sm cursor-pointer">GitHub</a>
+            <a href="https://linkedin.com/in/Amanrajraw0" target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:text-cyan-400 transition-colors font-space-grotesk text-sm cursor-pointer">LinkedIn</a>
+            <a href="https://twitter.com/Amanrajraw0" target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:text-cyan-400 transition-colors font-space-grotesk text-sm cursor-pointer">Twitter</a>
+            <a href="mailto:raj362256@gmail.com" className="text-slate-500 hover:text-cyan-400 transition-colors font-space-grotesk text-sm cursor-pointer">Email</a>
           </div>
         </div>
       </footer>

@@ -20,19 +20,28 @@ export default function ContactForm() {
       return;
     }
 
-    // Simulate an API call
     try {
-      await new Promise((resolve) => setTimeout(resolve, 1500));
-      
-      // Here you would typically call your backend or a service like Formspree
-      // Example: await fetch('/api/contact', { method: 'POST', body: JSON.stringify({ email, message }) });
-
-      toast.success("Message Sent Successfully!", {
-        description: "Thank you for reaching out. I'll get back to you soon.",
+      const response = await fetch("https://formsubmit.co/ajax/raj362256@gmail.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          email: email,
+          message: message,
+        }),
       });
 
-      setEmail("");
-      setMessage("");
+      if (response.ok) {
+        toast.success("Message Sent Successfully!", {
+          description: "Thank you for reaching out. I'll get back to you soon.",
+        });
+        setEmail("");
+        setMessage("");
+      } else {
+        throw new Error("Failed to send");
+      }
     } catch (err) {
       setError("Something went wrong. Please try again later.");
       toast.error("Failed to send message.");
